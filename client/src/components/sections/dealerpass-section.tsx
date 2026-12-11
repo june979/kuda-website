@@ -158,7 +158,8 @@ export default function DealerPassSection() {
           transition={{ duration: 0.5, delay: 0.4 }}
           className="text-center"
         >
-          <Card className="inline-flex items-center gap-4 p-4 sm:p-6 bg-gradient-to-r from-primary/10 to-blue-500/10 border-primary/20">
+          <a href="https://www.dealerpass.co.kr" target="_blank" rel="noopener" className="inline-block">
+          <Card className="inline-flex items-center gap-4 p-4 sm:p-6 bg-gradient-to-r from-primary/10 to-blue-500/10 border-primary/20 hover-elevate">
             <div className="w-12 h-12 rounded-xl bg-black flex items-center justify-center p-1 flex-shrink-0">
               <img
                 src={kudaLogo}
@@ -167,11 +168,12 @@ export default function DealerPassSection() {
               />
             </div>
             <div className="text-left">
-              <p className="font-semibold text-foreground">딜러패스 마크를 확인하세요</p>
-              <p className="text-sm text-muted-foreground">거래 전, 자세히 확인하고 방문하세요</p>
+              <p className="font-semibold text-foreground">협동조합이 만든 딜러패스 자세히 보기</p>
+              <p className="text-sm text-muted-foreground">거래 전, 딜러패스 마크를 확인하고 방문하세요</p>
             </div>
             <ArrowRight className="w-5 h-5 text-primary flex-shrink-0" />
           </Card>
+          </a>
         </motion.div>
       </div>
     </section>
