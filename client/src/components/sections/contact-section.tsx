@@ -18,10 +18,10 @@ const contacts = [
   {
     icon: Smartphone,
     category: "딜러패스 인증 / 시스템 문의",
-    organization: "딜러패스 운영팀",
-    name: "조혜령 실장",
-    phone: "010-5588-9740",
-    phoneRaw: "01055889740",
+    organization: "딜러패스 상담센터",
+    name: "AI 상담 · 신고 접수",
+    phone: "1866-5836",
+    phoneRaw: "18665836",
   },
 ];
 
