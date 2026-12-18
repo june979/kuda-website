@@ -7,9 +7,7 @@ import logo2 from "@assets/image_1769049224457.png";
 import logo3 from "@assets/image_1769049249459.png";
 import logo4 from "@assets/image_1769049293041.png";
 import logoDb from "@assets/image_1769049529279.png";
-import logoSamsung from "@assets/image_1769049563636.png";
-import logoKb from "@assets/image_1769049589556.png";
-import logoHyundai from "@assets/image_1769049616829.png";
+import logoBakcha from "@assets/logo-bakcha.png";
 
 const partners = [
   { name: "자동차매매공제조합", logo: logo1 },
@@ -17,9 +15,7 @@ const partners = [
   { name: "신한카드", logo: logo3 },
   { name: "JB우리캐피탈", logo: logo4 },
   { name: "DB손해보험", logo: logoDb },
-  { name: "삼성화재", logo: logoSamsung },
-  { name: "KB손해보험", logo: logoKb },
-  { name: "현대해상", logo: logoHyundai },
+  { name: "박차컴퍼니", logo: logoBakcha },
 ];
 
 export default function PartnersSection() {
@@ -52,9 +48,9 @@ export default function PartnersSection() {
         >
           <div className="overflow-hidden">
             <motion.div
-              className="flex gap-8"
+              className="flex gap-8 w-max pr-8"
               animate={{
-                x: [0, -1920],
+                x: ["0%", "-33.3333%"],
               }}
               transition={{
                 x: {
