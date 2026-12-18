@@ -17,7 +17,7 @@ const partners = [
   { name: "JB우리캐피탈", logo: logo4 },
   { name: "하나캐피탈", logo: logoHanaCapital },
   { name: "DB손해보험", logo: logoDb },
-  { name: "박차컴퍼니", logo: logoBakcha },
+  { name: "박차컴퍼니", logo: logoBakcha, imgClass: "h-5 sm:h-6 max-w-[200px]" },
 ];
 
 export default function PartnersSection() {
@@ -70,7 +70,7 @@ export default function PartnersSection() {
                   <img
                     src={partner.logo}
                     alt={partner.name}
-                    className="h-10 sm:h-12 w-auto max-w-[160px] object-contain"
+                    className={`${(partner as { imgClass?: string }).imgClass ?? "h-10 sm:h-12 max-w-[160px]"} w-auto object-contain`}
                     data-testid={`img-partner-${index}`}
                   />
                 </div>
