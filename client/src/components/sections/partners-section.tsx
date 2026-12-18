@@ -8,12 +8,14 @@ import logo3 from "@assets/image_1769049249459.png";
 import logo4 from "@assets/image_1769049293041.png";
 import logoDb from "@assets/image_1769049529279.png";
 import logoBakcha from "@assets/logo-bakcha.png";
+import logoHanaCapital from "@assets/logo-hanacapital.png";
 
 const partners = [
   { name: "자동차매매공제조합", logo: logo1 },
   { name: "iM캐피탈", logo: logo2 },
   { name: "신한카드", logo: logo3 },
   { name: "JB우리캐피탈", logo: logo4 },
+  { name: "하나캐피탈", logo: logoHanaCapital },
   { name: "DB손해보험", logo: logoDb },
   { name: "박차컴퍼니", logo: logoBakcha },
 ];
