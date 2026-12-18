@@ -11,9 +11,9 @@ const contacts = [
     icon: HeadphonesIcon,
     category: "고객 안심 센터 / 정책 협의",
     organization: "협동조합 사무국",
-    name: "강신호 사무총장",
-    phone: "010-6801-1077",
-    phoneRaw: "01068011077",
+    name: "한규민 사무총장",
+    phone: "010-2955-5388",
+    phoneRaw: "01029555388",
   },
   {
     icon: Smartphone,
